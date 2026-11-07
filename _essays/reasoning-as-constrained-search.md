@@ -9,6 +9,7 @@ related:
   - "[[quine-two-dogmas]]"
   - "[[ontology-philosophical-vs-engineering]]"
   - "[[dispositions-powers-capacities]]"
+  - '[[search-learning-and-evolution]]'
 tags:
   - reasoning
   - search
@@ -130,3 +131,8 @@ flowchart LR
 - 原始对话：`[[sources/reasoning-search-doubao-thread-2026-11-07]]`。
 - 本文删去了教材式重复、未经独立核验的外部引文和对话中的过强断言。
 - 后续若把其中的 OWL、Quine、LLM 技术结论作为事实引用，应另行查核一手或权威来源。
+
+## 后续讨论
+
+- [[search-learning-and-evolution]]：扩展到概率探索、神经网络训练与生物进化；区分随机性、多样性、反馈和结果积累，并限定“框架教条化”的用法。
+
