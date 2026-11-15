@@ -11,12 +11,12 @@ related:
 - '[[definition-of-ontology]]'
 - '[[ontology-philosophical-vs-engineering]]'
 - '[[open-world-vs-closed-world]]'
-last_review: '2026-09-27'
-next_review: '2026-09-28'
-interval_days: 1
-ease_factor: 2.5
-mastery: 0.4
-correct_streak: 0
+last_review: '2026-11-15'
+next_review: '2026-11-18'
+interval_days: 3
+ease_factor: 2.6
+mastery: 0.5
+correct_streak: 1
 error_log:
 - date: '2026-09-27'
   type: 理解表面化

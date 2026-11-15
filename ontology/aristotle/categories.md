@@ -12,11 +12,11 @@ related:
 - '[[being-qua-being]]'
 - '[[open-world-vs-closed-world]]'
 - '[[ddd-vs-ontology-engineering]]'
-last_review: '2026-09-27'
-next_review: '2026-09-28'
+last_review: '2026-11-15'
+next_review: '2026-11-16'
 interval_days: 1
 ease_factor: 2.1
-mastery: 0.1
+mastery: 0.2
 correct_streak: 0
 error_log:
 - date: 2026-09-04
@@ -30,6 +30,9 @@ error_log:
   type: 概念混淆
   brief: present in 方向第三次错：写成'张三 is present in Finance'而非'Finance is present in 张三'。said
     of 方向已纠正(2/3对)。根因：把 present in 理解为'存在于…之中'而非'依附于'
+- date: '2026-11-15'
+  type: 概念混淆
+  brief: "四分类象限映射全混：把第一实体(苏格拉底)误当成既said-of又present-in，普遍偶性(颜色)当成既非said-of亦非present-in。追问实体依附关系后回答正确"
 anki_cards:
 - anki_note_id: null
   type: basic

@@ -12,13 +12,16 @@ related:
   - '[[potentiality-and-actuality]]'
   - '[[ontology-philosophical-vs-engineering]]'
   - '[[ddd-vs-ontology-engineering]]'
-last_review: '2026-09-29'
-next_review: '2026-09-30'
-interval_days: 1
+last_review: '2026-11-15'
+next_review: '2026-11-17'
+interval_days: 2
 ease_factor: 2.5
-mastery: 0.3
-correct_streak: 0
-error_log: []
+mastery: 0.4
+correct_streak: 1
+error_log:
+- date: '2026-11-15'
+  type: 概念混淆
+  brief: "被现代汉语'原因'(高效机械因果)局限，困惑四因分类必要性。经aitia(完整解释的四个维度)与K8s/Redis架构映射后彻底打通"
 anki_cards:
   - anki_note_id: null
     type: basic
